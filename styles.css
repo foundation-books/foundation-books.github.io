@@ -2216,3 +2216,84 @@ body.deepseek-site-theme .site-nav a:focus-visible {
     max-width: 260px;
   }
 }
+
+/* ------------------------------------------------------------------
+   Site-wide fixes (Nov 2026)
+   ------------------------------------------------------------------ */
+
+/* The home link no longer floats over page content while scrolling. */
+body[class] .site-nav {
+  position: static;
+}
+
+/* Eyebrow label stacks above its section heading instead of sitting
+   in a narrow side column. */
+.section-heading {
+  grid-template-columns: 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+/* Homepage book titles are real h2 headings, sized below the page h1. */
+h2.book-card-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.6vw, 3rem);
+  line-height: 1.05;
+}
+
+/* Site footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1160px;
+  margin: clamp(40px, 7vw, 80px) auto 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+
+.site-footer a {
+  color: inherit;
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--ink);
+}
+
+/* Phone: homepage card buttons stack full-width across the card. */
+@media (max-width: 460px) {
+  .home-page .book-card-actions,
+  .home-page .book-card.two-volume .book-card-actions,
+  .home-page .book-card.three-volume .book-card-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-self: stretch;
+    gap: 8px;
+  }
+
+  .home-page .book-card-actions .button {
+    width: 100%;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
