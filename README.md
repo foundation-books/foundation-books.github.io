@@ -4,7 +4,7 @@ Static GitHub Pages site for the public `foundation-books.github.io` page.
 
 The generated site publishes only public artifacts:
 
-- `index.html` and `styles.css`
+- `index.html`, `styles.css`, `404.html`, `sitemap.xml`, and `robots.txt`
 - the five public book pages under `deep-dive-into-kimi/`, `deep-dive-into-deepseek/`,
   `deep-dive-into-sglang/`, `mathematics-in-deep-learning/`, and
   `applied-deep-learning/`
