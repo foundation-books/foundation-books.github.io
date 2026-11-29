@@ -46,7 +46,27 @@
     "@type": "SoftwareSourceCode",
     "name": "Mathematics in Modern LLMs companion code",
     "codeRepository": "https://github.com/foundation-books/mathematics-in-modern-llms-code"
-  }
+  },
+  "workExample": [
+    {
+      "@type": "Book",
+      "name": "Paperback edition",
+      "url": "https://www.amazon.com/dp/B0HSQDXLSW",
+      "bookFormat": "https://schema.org/Paperback"
+    },
+    {
+      "@type": "Book",
+      "name": "Hardcover edition",
+      "url": "https://www.amazon.com/dp/B0HSQZQRSJ",
+      "bookFormat": "https://schema.org/Hardcover"
+    },
+    {
+      "@type": "Book",
+      "name": "Kindle edition",
+      "url": "https://www.amazon.com/dp/B0HSQCNZ6V",
+      "bookFormat": "https://schema.org/EBook"
+    }
+  ]
 }
     </script>
   </head>
@@ -82,8 +102,13 @@
             generate text. Worked examples connect the mathematics to
             DeepSeek, Kimi, Gemma, Qwen, and Mistral.
           </p>
+          <nav class="actions" aria-label="Buy on Amazon US">
+            <a class="button primary" href="https://www.amazon.com/dp/B0HSQDXLSW">Buy Paperback</a>
+            <a class="button secondary" href="https://www.amazon.com/dp/B0HSQZQRSJ">Buy Hardcover</a>
+            <a class="button kindle" href="https://www.amazon.com/dp/B0HSQCNZ6V">Read on Kindle</a>
+          </nav>
           <nav class="actions" aria-label="Book resources">
-            <a class="button primary" href="#samples-title">Sample Chapters</a>
+            <a class="button secondary" href="#samples-title">Sample Chapters</a>
             <a class="button secondary" href="#contents-title">Table of Contents</a>
             <a class="button github" href="https://github.com/foundation-books/mathematics-in-modern-llms-code">
               Companion Code

@@ -47,13 +47,20 @@
   "workExample": [
     {
       "@type": "Book",
-      "name": "Print edition",
-      "url": "https://www.amazon.com/dp/B0H1ZZHDT2"
+      "name": "Paperback edition",
+      "url": "https://www.amazon.com/dp/B0H1ZZHDT2",
+      "bookFormat": "https://schema.org/Paperback"
+    },
+    {
+      "@type": "Book",
+      "name": "Hardcover edition",
+      "url": "https://www.amazon.com/dp/B0H1ZL11MJ",
+      "bookFormat": "https://schema.org/Hardcover"
     },
     {
       "@type": "Book",
       "name": "Kindle edition",
-      "url": "https://www.amazon.com/dp/B0GX32M8SP",
+      "url": "https://www.amazon.com/dp/B0HGMPDQV9",
       "bookFormat": "https://schema.org/EBook"
     }
   ]
@@ -109,11 +116,12 @@
                 <circle cx="19" cy="21" r="1"></circle>
                 <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
               </svg>
-              <span>Buy from Amazon</span>
+              <span>Buy Paperback</span>
             </a>
+            <a class="button secondary" href="https://www.amazon.com/dp/B0H1ZL11MJ">Buy Hardcover</a>
             <a
               class="button kindle"
-              href="https://www.amazon.com/dp/B0GX32M8SP"
+              href="https://www.amazon.com/dp/B0HGMPDQV9"
             >
               <svg
                 class="button-icon"
