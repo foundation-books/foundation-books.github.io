@@ -1890,14 +1890,16 @@ body.mdl-site-theme .license-note a {
 }
 
 @media (max-width: 460px) {
-  body.mdl-site-theme .actions {
+  body.mdl-site-theme .actions,
+  .mml-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 28px;
   }
 
-  body.mdl-site-theme .actions .button {
+  body.mdl-site-theme .actions .button,
+  .mml-actions .button {
     width: auto;
     min-height: 46px;
     padding: 0 12px;
