@@ -6,12 +6,12 @@
     <title>Foundation Books Project</title>
     <meta
       name="description"
-      content="Foundation Books Project textbook pages and companion resources, including Deep Dive into Kimi K3, Deep Dive into DeepSeek, Deep Dive into SGLang, Mathematics in Deep Learning, and Applied Deep Learning."
+      content="Foundation Books Project textbook pages and companion resources, including Deep Dive into Kimi K3, Deep Dive into DeepSeek, Deep Dive into SGLang, Mathematics in Modern LLMs, Mathematics in Deep Learning, and Applied Deep Learning."
     >
     <meta property="og:title" content="Foundation Books Project">
     <meta
       property="og:description"
-      content="Foundation Books Project textbook pages and companion resources, including Deep Dive into Kimi K3, Deep Dive into DeepSeek, Deep Dive into SGLang, Mathematics in Deep Learning, and Applied Deep Learning."
+      content="Foundation Books Project textbook pages and companion resources, including Deep Dive into Kimi K3, Deep Dive into DeepSeek, Deep Dive into SGLang, Mathematics in Modern LLMs, Mathematics in Deep Learning, and Applied Deep Learning."
     >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://foundation-books.github.io/">
@@ -67,12 +67,18 @@
         {
           "@type": "ListItem",
           "position": 4,
+          "url": "https://foundation-books.github.io/mathematics-in-modern-llms/",
+          "name": "Mathematics in Modern LLMs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
           "url": "https://foundation-books.github.io/mathematics-in-deep-learning/",
           "name": "Mathematics in Deep Learning"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "url": "https://foundation-books.github.io/applied-deep-learning/",
           "name": "Applied Deep Learning"
         }
@@ -549,6 +555,58 @@
         <article class="book-card">
           <a
             class="book-card-cover"
+            href="mathematics-in-modern-llms/"
+            aria-label="Mathematics in Modern LLMs book page"
+          >
+            <picture>
+              <source
+                type="image/webp"
+                srcset="
+                  assets/mathematics-in-modern-llms-cover-360.webp 360w,
+                  assets/mathematics-in-modern-llms-cover-540.webp 540w,
+                  assets/mathematics-in-modern-llms-cover-760.webp 760w,
+                  assets/mathematics-in-modern-llms-cover-1040.webp 1040w
+                "
+                sizes="(max-width: 460px) 172px, (max-width: 820px) 240px, 270px"
+              >
+              <img
+                src="assets/mathematics-in-modern-llms-cover-540.jpg"
+                srcset="
+                  assets/mathematics-in-modern-llms-cover-360.jpg 360w,
+                  assets/mathematics-in-modern-llms-cover-540.jpg 540w,
+                  assets/mathematics-in-modern-llms-cover-760.jpg 760w,
+                  assets/mathematics-in-modern-llms-cover-1040.jpg 1040w
+                "
+                sizes="(max-width: 460px) 172px, (max-width: 820px) 240px, 270px"
+                alt="Cover of Mathematics in Modern LLMs"
+                width="540"
+                height="699"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+          </a>
+          <div class="book-card-copy">
+            <span class="book-card-label">First edition</span>
+            <h2 class="book-card-title">
+              <a class="book-card-title-link" href="mathematics-in-modern-llms/">Mathematics in Modern LLMs</a>
+            </h2>
+            <span class="book-card-description">
+              The mathematics of attention, expert routing, post-training, and
+              text generation, with examples from DeepSeek, Kimi, Gemma, Qwen,
+              and Mistral.
+            </span>
+            <div class="book-card-actions">
+              <a class="button primary" href="mathematics-in-modern-llms/">View Book</a>
+              <a class="button github" href="https://github.com/foundation-books/mathematics-in-modern-llms-code">
+                Companion Code
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="book-card">
+          <a
+            class="book-card-cover"
             href="mathematics-in-deep-learning/"
             aria-label="Mathematics in Deep Learning book page"
           >
@@ -760,7 +818,7 @@
         <nav aria-label="Footer">
           <a href="./">All books</a>
           <a href="https://github.com/foundation-books">GitHub</a>
-          <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Sample chapters: CC BY-NC-ND 4.0</a>
+          <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>
         </nav>
       </footer>
     </main>

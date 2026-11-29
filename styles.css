@@ -246,6 +246,13 @@ h1 {
   overflow-wrap: break-word;
 }
 
+.mml-title {
+  max-width: 100%;
+  font-size: clamp(2.5rem, 6.2vw, 5.7rem);
+  line-height: 1;
+  text-wrap: balance;
+}
+
 .subtitle {
   max-width: 62ch;
   margin: 24px 0 0;
@@ -433,6 +440,15 @@ h2 {
   padding: 0;
   list-style: none;
   counter-reset: chapters;
+}
+
+.mml-contents .toc-volume {
+  margin-top: clamp(24px, 5vw, 42px);
+}
+
+.mml-contents .toc-list {
+  margin-top: 0;
+  counter-reset: chapters var(--chapter-start, 0);
 }
 
 .toc-list li {

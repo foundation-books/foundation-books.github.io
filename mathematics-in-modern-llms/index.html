@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mathematics in Modern LLMs | Foundation Books</title>
+    <meta
+      name="description"
+      content="Browse sample chapters, the table of contents, and SymPy companion code for Mathematics in Modern LLMs by Yin Yang."
+    >
+    <meta property="og:title" content="Mathematics in Modern LLMs">
+    <meta
+      property="og:description"
+      content="Work through the mathematics behind DeepSeek, Kimi, Gemma, Qwen, and Mistral in this textbook by Yin Yang."
+    >
+    <meta property="og:type" content="book">
+    <meta property="og:url" content="https://foundation-books.github.io/mathematics-in-modern-llms/">
+    <meta property="og:image" content="https://foundation-books.github.io/assets/mathematics-in-modern-llms-cover-1040.jpg">
+    <meta property="og:image:alt" content="Cover of Mathematics in Modern LLMs">
+    <link rel="canonical" href="https://foundation-books.github.io/mathematics-in-modern-llms/">
+    <link rel="icon" type="image/png" sizes="96x96" href="../assets/foundation-books-logo-96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/foundation-books-logo-180.png">
+    <link rel="stylesheet" href="../styles.css?v=site-20261129-2">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Mathematics in Modern LLMs",
+  "alternativeHeadline": "DeepSeek | Kimi | Gemma | Qwen | Mistral",
+  "url": "https://foundation-books.github.io/mathematics-in-modern-llms/",
+  "image": "https://foundation-books.github.io/assets/mathematics-in-modern-llms-cover-1040.jpg",
+  "description": "A textbook on the mathematics of modern language models, with worked examples, exercises, and SymPy homework in 20 chapters.",
+  "author": {
+    "@type": "Person",
+    "name": "Yin Yang"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Foundation Books",
+    "url": "https://foundation-books.github.io/"
+  },
+  "bookEdition": "First edition",
+  "inLanguage": "en",
+  "subjectOf": {
+    "@type": "SoftwareSourceCode",
+    "name": "Mathematics in Modern LLMs companion code",
+    "codeRepository": "https://github.com/foundation-books/mathematics-in-modern-llms-code"
+  }
+}
+    </script>
+  </head>
+  <body>
+    <main class="page book-page">
+      <nav class="site-nav" aria-label="Site">
+        <a class="site-brand" href="../">
+          <img
+            class="site-brand-logo"
+            src="../assets/foundation-books-logo-68.png"
+            srcset="
+              ../assets/foundation-books-logo-68.png 68w,
+              ../assets/foundation-books-logo-96.png 96w,
+              ../assets/foundation-books-logo-152.png 152w
+            "
+            sizes="34px"
+            alt=""
+            width="68"
+            height="68"
+            decoding="async"
+          >
+          <span>Foundation Books</span>
+        </a>
+      </nav>
+
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="publisher">Yin Yang · First edition</p>
+          <h1 id="title" class="mml-title">Mathematics in Modern LLMs</h1>
+          <p class="subtitle">
+            Work through how language models store sequence information,
+            route tokens to experts, learn from preferences and rewards, and
+            generate text. Worked examples connect the mathematics to
+            DeepSeek, Kimi, Gemma, Qwen, and Mistral.
+          </p>
+          <nav class="actions" aria-label="Book resources">
+            <a class="button primary" href="#samples-title">Sample Chapters</a>
+            <a class="button secondary" href="#contents-title">Table of Contents</a>
+            <a class="button github" href="https://github.com/foundation-books/mathematics-in-modern-llms-code">
+              Companion Code
+            </a>
+          </nav>
+        </div>
+        <figure class="cover-panel">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="
+                ../assets/mathematics-in-modern-llms-cover-360.webp 360w,
+                ../assets/mathematics-in-modern-llms-cover-540.webp 540w,
+                ../assets/mathematics-in-modern-llms-cover-760.webp 760w,
+                ../assets/mathematics-in-modern-llms-cover-1040.webp 1040w
+              "
+              sizes="(max-width: 960px) 300px, 390px"
+            >
+            <img
+              src="../assets/mathematics-in-modern-llms-cover-760.jpg"
+              srcset="
+                ../assets/mathematics-in-modern-llms-cover-360.jpg 360w,
+                ../assets/mathematics-in-modern-llms-cover-540.jpg 540w,
+                ../assets/mathematics-in-modern-llms-cover-760.jpg 760w,
+                ../assets/mathematics-in-modern-llms-cover-1040.jpg 1040w
+              "
+              sizes="(max-width: 960px) 300px, 390px"
+              alt="Cover of Mathematics in Modern LLMs"
+              width="760"
+              height="983"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </picture>
+        </figure>
+      </section>
+
+      <section class="samples" aria-labelledby="samples-title">
+        <h2 id="samples-title">Sample Chapters</h2>
+        <p class="license-note">Copyright &copy; 2026 Yin Yang. All rights reserved.</p>
+        <div class="sample-list">
+          <a class="sample-card" href="sample-chapters/language-modeling-as-probability-and-compression.pdf">
+            <span class="sample-meta">Chapter 1 · 15 pages</span>
+            <span class="sample-title">Language Modeling as Probability and Compression</span>
+            <span class="sample-description">
+              Compute sequence probabilities, cross-entropy, and coding
+              lengths using a small language model.
+            </span>
+            <span class="sample-action">Open PDF</span>
+          </a>
+          <a class="sample-card" href="sample-chapters/softmax-attention.pdf">
+            <span class="sample-meta">Chapter 4 · 22 pages</span>
+            <span class="sample-title">Softmax Attention: Retrieval and Optimization</span>
+            <span class="sample-description">
+              Calculate causal attention and derive gradients for queries,
+              keys, and values.
+            </span>
+            <span class="sample-action">Open PDF</span>
+          </a>
+          <a class="sample-card" href="sample-chapters/delta-rules-and-gated-memory.pdf">
+            <span class="sample-meta">Chapter 9 · 27 pages</span>
+            <span class="sample-title">Delta Rules, Gated Memory, and Hybrid Sequence Models</span>
+            <span class="sample-description">
+              Derive a delta-rule memory update and compare sequential and
+              blockwise ways to evaluate it.
+            </span>
+            <span class="sample-action">Open PDF</span>
+          </a>
+          <a class="sample-card" href="sample-chapters/optimization-from-adamw-to-muon.pdf">
+            <span class="sample-meta">Chapter 14 · 26 pages</span>
+            <span class="sample-title">Optimization from AdamW to Muon</span>
+            <span class="sample-description">
+              Compare AdamW and Muon and work through the matrix operations
+              behind their update rules.
+            </span>
+            <span class="sample-action">Open PDF</span>
+          </a>
+          <a class="sample-card" href="sample-chapters/speculative-decoding.pdf">
+            <span class="sample-meta">Chapter 19 · 33 pages</span>
+            <span class="sample-title">Sampling, Multi-Token Prediction, and Speculative Decoding</span>
+            <span class="sample-description">
+              Derive how speculative decoding accepts or corrects proposals
+              to preserve the target model's sampling distribution.
+            </span>
+            <span class="sample-action">Open PDF</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="contents mml-contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">Table of Contents</h2>
+        <div class="toc-volume">
+          <h3>Part I · Mathematical Foundations</h3>
+          <ol class="toc-list" role="list">
+            <li>Language Modeling as Probability and Compression</li>
+            <li>Matrix Derivatives and Gradient Flow</li>
+          </ol>
+        </div>
+        <div class="toc-volume">
+          <h3>Part II · Tokens, Attention, and Sequence Memory</h3>
+          <ol class="toc-list" role="list" start="3" style="--chapter-start: 2">
+            <li>Tokens, Embeddings, and Positional Geometry</li>
+            <li>Softmax Attention: Retrieval and Optimization</li>
+            <li>The Mathematics of Efficient Attention</li>
+            <li>Sharing and Compressing Attention State</li>
+            <li>Sparse and Hierarchical Attention for Long Contexts</li>
+            <li>Linear Attention and Recurrent State-Space Models</li>
+            <li>Delta Rules, Gated Memory, and Hybrid Sequence Models</li>
+          </ol>
+        </div>
+        <div class="toc-volume">
+          <h3>Part III · Depth, Routing, and Model Capacity</h3>
+          <ol class="toc-list" role="list" start="10" style="--chapter-start: 9">
+            <li>Gates, Normalization, and Activation Control</li>
+            <li>Learning Across Depth: Residuals and Hyper-Connections</li>
+            <li>Mixture-of-Experts and Balanced Routing</li>
+            <li>Conditional Memory and Lookup-Based Capacity</li>
+          </ol>
+        </div>
+        <div class="toc-volume">
+          <h3>Part IV · Optimization, Scaling, and Post-Training</h3>
+          <ol class="toc-list" role="list" start="14" style="--chapter-start: 13">
+            <li>Optimization from AdamW to Muon</li>
+            <li>Scaling Laws, Data Mixtures, and Compute Allocation</li>
+            <li>Low-Precision Arithmetic and Quantization-Aware Training</li>
+            <li>Post-Training: Adaptation, Distillation, and Preferences</li>
+            <li>Reinforcement Learning for Reasoning and Agents</li>
+          </ol>
+        </div>
+        <div class="toc-volume">
+          <h3>Part V · Text Generation</h3>
+          <ol class="toc-list" role="list" start="19" style="--chapter-start: 18">
+            <li>Sampling, Multi-Token Prediction, and Speculative Decoding</li>
+            <li>Discrete Diffusion and Parallel Text Generation</li>
+          </ol>
+        </div>
+        <div class="toc-volume">
+          <h3>Back Matter</h3>
+          <ul>
+            <li>Conclusion: A Mathematical View of Modern Language Models</li>
+            <li>Appendix A: Mathematical Tools for Model Evaluation</li>
+            <li>References</li>
+            <li>Exercise Answers</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contents" aria-labelledby="companion-title">
+        <h2 id="companion-title">Exercises and Companion Code</h2>
+        <p class="subtitle">
+          Each chapter has eight written exercises with worked answers at the
+          back of the book, plus a SymPy homework assignment. The companion
+          repository provides starter files, chapter guides, and executable
+          reference solutions.
+        </p>
+        <div class="actions">
+          <a
+            class="button secondary"
+            href="https://github.com/foundation-books/mathematics-in-modern-llms-code/tree/60aed03f49735f6d9baefaf067b778e684c757d3"
+          >First-Edition Code Snapshot</a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 Foundation Books</p>
+        <nav aria-label="Footer">
+          <a href="../">All books</a>
+          <a href="https://github.com/foundation-books">GitHub</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>
