@@ -10,6 +10,7 @@ function setupPreview(trigger, dialog) {
   const cover = trigger.closest('figure').querySelector('img');
   const bookTitle = document.querySelector('#title').textContent.trim();
   const options = document.querySelector('#book-preview-models');
+  const closeIcon = new URL('./button-icons.svg#close', import.meta.url);
   const failedLoads = new Map();
   let supportsWebGL;
 
@@ -20,7 +21,12 @@ function setupPreview(trigger, dialog) {
     <header class="book-preview-header">
       <h2 id="book-preview-title"></h2>
       <form method="dialog">
-        <button class="button secondary book-preview-close" type="submit" autofocus>Close</button>
+        <button class="button secondary book-preview-close" type="submit" autofocus>
+          <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="${closeIcon}"></use>
+          </svg>
+          <span>Close</span>
+        </button>
       </form>
     </header>
     <label class="book-preview-volume" hidden>

@@ -23,8 +23,8 @@
     <link rel="canonical" href="https://foundation-books.github.io/deep-dive-into-kimi/">
     <link rel="icon" type="image/png" sizes="96x96" href="../assets/foundation-books-logo-96.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/foundation-books-logo-180.png">
-    <link rel="stylesheet" href="../styles.css?v=book-3d-1">
-    <script type="module" src="../assets/book-preview.js"></script>
+    <link rel="stylesheet" href="../styles.css?v=button-states-1">
+    <script type="module" src="../assets/book-preview.js?v=button-states-1"></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -174,10 +174,23 @@
             training, and long-context serving.
           </p>
           <div class="actions" aria-label="Primary links">
-            <a class="button primary" href="#editions">Explore the Editions</a>
-            <a class="button secondary" href="#contents-title">Chapter Slides</a>
+            <a class="button primary" href="#editions">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#library"></use>
+              </svg>
+              <span>Explore the Editions</span>
+            </a>
+            <a class="button secondary" href="#contents-title">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#slides"></use>
+              </svg>
+              <span>Chapter Slides</span>
+            </a>
             <a class="button github" href="https://github.com/foundation-books/deep-dive-into-kimi-code">
-              Companion Code
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#github"></use>
+              </svg>
+              <span>Companion Code</span>
             </a>
           </div>
           <dl class="facts">
@@ -230,7 +243,12 @@
             aria-haspopup="dialog"
             aria-controls="book-preview"
             hidden
-          >View in 3D</button>
+          >
+            <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="../assets/button-icons.svg#cube"></use>
+            </svg>
+            <span>View in 3D</span>
+          </button>
           <template id="book-preview-models">
             <option value="../assets/deep-dive-into-kimi-volume-1-hardcover.glb">Volume I</option>
             <option value="../assets/deep-dive-into-kimi-volume-2-hardcover.glb">Volume II</option>
@@ -250,9 +268,24 @@
             and native multimodal pretraining.
           </p>
           <div class="volume-links" aria-label="Volume I purchase links">
-            <a class="button primary" href="https://www.amazon.com/dp/B0HMMCM7WY" aria-label="Volume I paperback on Amazon">Paperback</a>
-            <a class="button secondary" href="https://www.amazon.com/dp/B0HMMDDHM2" aria-label="Volume I hardcover on Amazon">Hardcover</a>
-            <a class="button kindle" href="https://www.amazon.com/dp/B0HMM6GVYP" aria-label="Volume I Kindle edition on Amazon">Kindle</a>
+            <a class="button primary" href="https://www.amazon.com/dp/B0HMMCM7WY" aria-label="Volume I paperback on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#cart"></use>
+              </svg>
+              <span>Paperback</span>
+            </a>
+            <a class="button secondary" href="https://www.amazon.com/dp/B0HMMDDHM2" aria-label="Volume I hardcover on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book"></use>
+              </svg>
+              <span>Hardcover</span>
+            </a>
+            <a class="button kindle" href="https://www.amazon.com/dp/B0HMM6GVYP" aria-label="Volume I Kindle edition on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book-open"></use>
+              </svg>
+              <span>Kindle</span>
+            </a>
           </div>
         </article>
         <article class="volume-card">
@@ -265,9 +298,24 @@
             context, coding, kernel optimization, and agent evaluation.
           </p>
           <div class="volume-links" aria-label="Volume II purchase links">
-            <a class="button primary" href="https://www.amazon.com/dp/B0HMMFNT6V" aria-label="Volume II paperback on Amazon">Paperback</a>
-            <a class="button secondary" href="https://www.amazon.com/dp/B0HMNKKMRB" aria-label="Volume II hardcover on Amazon">Hardcover</a>
-            <a class="button kindle" href="https://www.amazon.com/dp/B0H968CP4Y" aria-label="Volume II Kindle edition on Amazon">Kindle</a>
+            <a class="button primary" href="https://www.amazon.com/dp/B0HMMFNT6V" aria-label="Volume II paperback on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#cart"></use>
+              </svg>
+              <span>Paperback</span>
+            </a>
+            <a class="button secondary" href="https://www.amazon.com/dp/B0HMNKKMRB" aria-label="Volume II hardcover on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book"></use>
+              </svg>
+              <span>Hardcover</span>
+            </a>
+            <a class="button kindle" href="https://www.amazon.com/dp/B0H968CP4Y" aria-label="Volume II Kindle edition on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book-open"></use>
+              </svg>
+              <span>Kindle</span>
+            </a>
           </div>
         </article>
         <article class="volume-card">
@@ -281,9 +329,24 @@
             low-precision execution, and speculative decoding.
           </p>
           <div class="volume-links" aria-label="Volume III purchase links">
-            <a class="button primary" href="https://www.amazon.com/dp/B0HMNMNQHB" aria-label="Volume III paperback on Amazon">Paperback</a>
-            <a class="button secondary" href="https://www.amazon.com/dp/B0HMNMF5D8" aria-label="Volume III hardcover on Amazon">Hardcover</a>
-            <a class="button kindle" href="https://www.amazon.com/dp/B0HMNM5MZZ" aria-label="Volume III Kindle edition on Amazon">Kindle</a>
+            <a class="button primary" href="https://www.amazon.com/dp/B0HMNMNQHB" aria-label="Volume III paperback on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#cart"></use>
+              </svg>
+              <span>Paperback</span>
+            </a>
+            <a class="button secondary" href="https://www.amazon.com/dp/B0HMNMF5D8" aria-label="Volume III hardcover on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book"></use>
+              </svg>
+              <span>Hardcover</span>
+            </a>
+            <a class="button kindle" href="https://www.amazon.com/dp/B0HMNM5MZZ" aria-label="Volume III Kindle edition on Amazon">
+              <svg class="button-icon" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/button-icons.svg#book-open"></use>
+              </svg>
+              <span>Kindle</span>
+            </a>
           </div>
         </article>
       </section>
