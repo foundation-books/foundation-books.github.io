@@ -683,6 +683,128 @@ body.kimi-site-theme .toc-slide-link:focus-visible {
   margin-top: clamp(20px, 4vw, 42px);
 }
 
+.book-preview-hero {
+  scroll-margin-top: 80px;
+  text-align: center;
+}
+
+.cover-stack.book-preview-hero {
+  display: block;
+  justify-self: center;
+  width: 100%;
+}
+
+.book-preview-hero img {
+  border-radius: 8px;
+}
+
+.book-preview-trigger,
+.book-preview-close {
+  min-height: 44px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--accent-strong);
+  cursor: pointer;
+}
+
+.book-preview-trigger {
+  margin-top: 14px;
+}
+
+.book-preview-trigger[hidden],
+.book-preview-volume[hidden] {
+  display: none;
+}
+
+.book-preview-dialog {
+  width: min(720px, calc(100% - 24px));
+  max-height: calc(100% - 24px);
+  padding: clamp(12px, 3vw, 22px);
+  border: 1px solid var(--glass-line, var(--line));
+  border-radius: 12px;
+  background: #f8fcfa;
+  color: var(--ink);
+  box-shadow: 0 24px 68px rgba(10, 47, 57, 0.22);
+}
+
+.book-preview-dialog::backdrop {
+  background: rgba(10, 28, 34, 0.64);
+}
+
+.book-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.book-preview-header h2 {
+  margin: 0;
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+}
+
+.book-preview-volume {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.book-preview-volume select {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--glass-line, var(--line));
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+}
+
+.book-preview-stage {
+  position: relative;
+  height: min(58vh, 480px);
+  height: min(58dvh, 480px);
+  min-height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: radial-gradient(ellipse at 48% 34%, #f9fcfa, #e4eeea) center / contain no-repeat;
+}
+
+.book-preview-model,
+.book-preview-model model-viewer {
+  display: block;
+  width: 100%;
+  height: 100%;
+  --progress-bar-height: 0px;
+}
+
+.book-preview-model model-viewer[inert] {
+  opacity: 0;
+}
+
+.book-preview-status {
+  position: absolute;
+  inset: auto 12px 12px;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #f8fcfa;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.book-preview-hint {
+  margin: 12px 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+  text-align: center;
+}
+
 .volume-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

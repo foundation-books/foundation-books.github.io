@@ -17,7 +17,7 @@
     <meta property="og:url" content="https://foundation-books.github.io/deep-dive-into-deepseek/">
     <meta
       property="og:image"
-      content="https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1200.jpg"
+      content="https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-hero-1200.jpg"
     >
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Deep Dive into DeepSeek">
@@ -27,19 +27,20 @@
     >
     <meta
       name="twitter:image"
-      content="https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1200.jpg"
+      content="https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-hero-1200.jpg"
     >
     <link rel="icon" type="image/png" sizes="96x96" href="../assets/foundation-books-logo-96.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/foundation-books-logo-180.png">
     <link rel="canonical" href="https://foundation-books.github.io/deep-dive-into-deepseek/">
-    <link rel="stylesheet" href="../styles.css?v=site-20261129-1">
+    <link rel="stylesheet" href="../styles.css?v=book-3d-1">
+    <script type="module" src="../assets/book-preview.js"></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Book",
   "name": "Deep Dive into DeepSeek",
   "url": "https://foundation-books.github.io/deep-dive-into-deepseek/",
-  "image": "https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1200.jpg",
+  "image": "https://foundation-books.github.io/assets/deep-dive-into-deepseek-hardcover-hero-1200.jpg",
   "description": "A Foundation Books two-volume technical guide with free chapter overview slides on DeepSeek models, training, reasoning, serving systems, distributed execution, kernels, and correctness.",
   "author": {
     "@type": "Person",
@@ -202,34 +203,46 @@
             </a>
           </div>
         </div>
-        <figure class="cover-stack hero-mockup">
+        <figure class="cover-stack hero-mockup book-preview-hero" id="book-hero">
           <picture>
             <source
               type="image/webp"
               srcset="
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-640.webp 640w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-920.webp 920w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1200.webp 1200w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1536.webp 1536w
+                ../assets/deep-dive-into-deepseek-hardcover-hero-640.webp 640w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-920.webp 920w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-1200.webp 1200w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-1536.webp 1536w
               "
-              sizes="(max-width: 460px) 420px, (max-width: 960px) 560px, 520px"
+              sizes="(max-width: 460px) calc(100vw - 44px), (max-width: 960px) 560px, 520px"
             >
             <img
-              src="../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-920.jpg"
+              src="../assets/deep-dive-into-deepseek-hardcover-hero-920.jpg"
               srcset="
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-640.jpg 640w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-920.jpg 920w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1200.jpg 1200w,
-                ../assets/deep-dive-into-deepseek-hardcover-imagegen-mockup-1536.jpg 1536w
+                ../assets/deep-dive-into-deepseek-hardcover-hero-640.jpg 640w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-920.jpg 920w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-1200.jpg 1200w,
+                ../assets/deep-dive-into-deepseek-hardcover-hero-1536.jpg 1536w
               "
-              sizes="(max-width: 460px) 420px, (max-width: 960px) 560px, 520px"
-              alt="Hardcover mockup of Deep Dive into DeepSeek Volume I and Volume II"
+              sizes="(max-width: 460px) calc(100vw - 44px), (max-width: 960px) 560px, 520px"
+              alt="Deep Dive into DeepSeek hardcover volumes I and II"
               width="920"
               height="613"
               decoding="async"
               fetchpriority="high"
             >
           </picture>
+          <button
+            class="button secondary book-preview-trigger"
+            type="button"
+            data-book-preview="Hardcover"
+            aria-haspopup="dialog"
+            aria-controls="book-preview"
+            hidden
+          >View in 3D</button>
+          <template id="book-preview-models">
+            <option value="../assets/deep-dive-into-deepseek-volume-1-hardcover.glb">Volume I</option>
+            <option value="../assets/deep-dive-into-deepseek-volume-2-hardcover.glb">Volume II</option>
+          </template>
         </figure>
       </section>
 

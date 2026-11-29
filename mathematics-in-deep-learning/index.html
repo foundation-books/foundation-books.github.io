@@ -15,18 +15,19 @@
     >
     <meta property="og:type" content="book">
     <meta property="og:url" content="https://foundation-books.github.io/mathematics-in-deep-learning/">
-    <meta property="og:image" content="https://foundation-books.github.io/assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1200.jpg">
+    <meta property="og:image" content="https://foundation-books.github.io/assets/mathematics-in-deep-learning-hardcover-hero-1200.jpg">
     <link rel="icon" type="image/png" sizes="96x96" href="../assets/foundation-books-logo-96.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/foundation-books-logo-180.png">
     <link rel="canonical" href="https://foundation-books.github.io/mathematics-in-deep-learning/">
-    <link rel="stylesheet" href="../styles.css?v=site-20261129-1">
+    <link rel="stylesheet" href="../styles.css?v=book-3d-1">
+    <script type="module" src="../assets/book-preview.js"></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Book",
   "name": "Mathematics in Deep Learning",
   "url": "https://foundation-books.github.io/mathematics-in-deep-learning/",
-  "image": "https://foundation-books.github.io/assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1200.jpg",
+  "image": "https://foundation-books.github.io/assets/mathematics-in-deep-learning-hardcover-hero-1200.jpg",
   "description": "A Foundation Books textbook page with sample chapters, free chapter overview slides, table of contents, Amazon, and companion code.",
   "author": {
     "@type": "Person",
@@ -146,34 +147,46 @@
             </a>
           </div>
         </div>
-        <figure class="cover-panel hero-mockup mdl-hardcover-showcase">
+        <figure class="cover-panel hero-mockup mdl-hardcover-showcase book-preview-hero" id="book-hero">
           <picture>
             <source
               type="image/webp"
               srcset="
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-640.webp 640w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-920.webp 920w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1200.webp 1200w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1536.webp 1536w
+                ../assets/mathematics-in-deep-learning-hardcover-hero-640.webp 640w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-920.webp 920w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-1200.webp 1200w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-1536.webp 1536w
               "
               sizes="(max-width: 460px) 280px, 380px"
             >
             <img
-              src="../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-920.jpg"
+              id="hardcover-hero"
+              src="../assets/mathematics-in-deep-learning-hardcover-hero-920.jpg"
               srcset="
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-640.jpg 640w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-920.jpg 920w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1200.jpg 1200w,
-                ../assets/mathematics-in-deep-learning-hardcover-imagegen-mockup-1536.jpg 1536w
+                ../assets/mathematics-in-deep-learning-hardcover-hero-640.jpg 640w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-920.jpg 920w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-1200.jpg 1200w,
+                ../assets/mathematics-in-deep-learning-hardcover-hero-1536.jpg 1536w
               "
               sizes="(max-width: 460px) 280px, 380px"
-              alt="Hardcover mockup of Mathematics in Deep Learning"
+              alt="Front cover and spine of the Mathematics in Deep Learning hardcover"
               width="920"
               height="613"
               decoding="async"
               fetchpriority="high"
             >
           </picture>
+          <button
+            class="button secondary book-preview-trigger"
+            type="button"
+            data-book-preview="Hardcover"
+            aria-haspopup="dialog"
+            aria-controls="book-preview"
+            hidden
+          >View in 3D</button>
+          <template id="book-preview-models">
+            <option value="../assets/mathematics-in-deep-learning-hardcover.glb">Hardcover</option>
+          </template>
         </figure>
       </section>
       <section class="samples" aria-labelledby="sample-chapters">

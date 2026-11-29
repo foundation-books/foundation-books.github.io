@@ -15,12 +15,13 @@
     >
     <meta property="og:type" content="book">
     <meta property="og:url" content="https://foundation-books.github.io/mathematics-in-modern-llms/">
-    <meta property="og:image" content="https://foundation-books.github.io/assets/mathematics-in-modern-llms-cover-1040.jpg">
-    <meta property="og:image:alt" content="Cover of Mathematics in Modern LLMs">
+    <meta property="og:image" content="https://foundation-books.github.io/assets/mathematics-in-modern-llms-hardcover-hero-1200.jpg">
+    <meta property="og:image:alt" content="Front cover and spine of the Mathematics in Modern LLMs hardcover">
     <link rel="canonical" href="https://foundation-books.github.io/mathematics-in-modern-llms/">
     <link rel="icon" type="image/png" sizes="96x96" href="../assets/foundation-books-logo-96.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/foundation-books-logo-180.png">
-    <link rel="stylesheet" href="../styles.css?v=site-20261129-2">
+    <link rel="stylesheet" href="../styles.css?v=book-3d-1">
+    <script type="module" src="../assets/book-preview.js"></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,7 +29,7 @@
   "name": "Mathematics in Modern LLMs",
   "alternativeHeadline": "DeepSeek | Kimi | Gemma | Qwen | Mistral",
   "url": "https://foundation-books.github.io/mathematics-in-modern-llms/",
-  "image": "https://foundation-books.github.io/assets/mathematics-in-modern-llms-cover-1040.jpg",
+  "image": "https://foundation-books.github.io/assets/mathematics-in-modern-llms-hardcover-hero-1200.jpg",
   "description": "A textbook on the mathematics of modern language models, with worked examples, exercises, and SymPy homework in 20 chapters.",
   "author": {
     "@type": "Person",
@@ -89,34 +90,45 @@
             </a>
           </nav>
         </div>
-        <figure class="cover-panel">
+        <figure class="cover-panel hero-mockup book-preview-hero" id="book-hero">
           <picture>
             <source
               type="image/webp"
               srcset="
-                ../assets/mathematics-in-modern-llms-cover-360.webp 360w,
-                ../assets/mathematics-in-modern-llms-cover-540.webp 540w,
-                ../assets/mathematics-in-modern-llms-cover-760.webp 760w,
-                ../assets/mathematics-in-modern-llms-cover-1040.webp 1040w
+                ../assets/mathematics-in-modern-llms-hardcover-hero-640.webp 640w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-920.webp 920w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-1200.webp 1200w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-1536.webp 1536w
               "
-              sizes="(max-width: 960px) 300px, 390px"
+              sizes="(max-width: 460px) calc(100vw - 44px), 390px"
             >
             <img
-              src="../assets/mathematics-in-modern-llms-cover-760.jpg"
+              src="../assets/mathematics-in-modern-llms-hardcover-hero-920.jpg"
               srcset="
-                ../assets/mathematics-in-modern-llms-cover-360.jpg 360w,
-                ../assets/mathematics-in-modern-llms-cover-540.jpg 540w,
-                ../assets/mathematics-in-modern-llms-cover-760.jpg 760w,
-                ../assets/mathematics-in-modern-llms-cover-1040.jpg 1040w
+                ../assets/mathematics-in-modern-llms-hardcover-hero-640.jpg 640w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-920.jpg 920w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-1200.jpg 1200w,
+                ../assets/mathematics-in-modern-llms-hardcover-hero-1536.jpg 1536w
               "
-              sizes="(max-width: 960px) 300px, 390px"
-              alt="Cover of Mathematics in Modern LLMs"
-              width="760"
-              height="983"
+              sizes="(max-width: 460px) calc(100vw - 44px), 390px"
+              alt="Front cover and spine of the Mathematics in Modern LLMs hardcover"
+              width="920"
+              height="613"
               decoding="async"
               fetchpriority="high"
             >
           </picture>
+          <button
+            class="button secondary book-preview-trigger"
+            type="button"
+            data-book-preview="Hardcover"
+            aria-haspopup="dialog"
+            aria-controls="book-preview"
+            hidden
+          >View in 3D</button>
+          <template id="book-preview-models">
+            <option value="../assets/mathematics-in-modern-llms-hardcover.glb">Hardcover</option>
+          </template>
         </figure>
       </section>
 
